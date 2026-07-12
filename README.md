@@ -43,12 +43,12 @@ Step through the lessons chronologically. Each commit leaves the tree runnable �
 
 | Step | Commit | Description |
 |---|---|---|
-| 0 | `<will backfill>` | init: project scaffold |
-| 1 | `<will backfill>` | step 1: Bun WebSocket echo server |
-| 2 | `<will backfill>` | step 2: naive nginx proxy (fails on Upgrade) |
-| 3 | `<will backfill>` | step 3: Upgrade + Connection headers via map |
-| 4 | `<will backfill>` | step 4: buffering off + timeouts + keepalive |
-| 5 | `<will backfill>` | step 5: k6 script — 200 sockets held 10 min |
+| 0 | [`62fc2b4`](https://github.com/vytharion/nginx-websocket-reverse-proxy/commit/62fc2b4) | init: project scaffold |
+| 1 | [`71f2d1d`](https://github.com/vytharion/nginx-websocket-reverse-proxy/commit/71f2d1d) | step 1: Bun WebSocket echo server on :3000 |
+| 2 | [`adf4d2b`](https://github.com/vytharion/nginx-websocket-reverse-proxy/commit/adf4d2b) | step 2: naive nginx proxy (Upgrade handshake fails) |
+| 3 | [`91d9db7`](https://github.com/vytharion/nginx-websocket-reverse-proxy/commit/91d9db7) | step 3: proxy_set_header Upgrade + Connection via map |
+| 4 | [`4eb7053`](https://github.com/vytharion/nginx-websocket-reverse-proxy/commit/4eb7053) | step 4: buffering off + read/send timeouts + keepalive pool |
+| 5 | [`6ebf2d4`](https://github.com/vytharion/nginx-websocket-reverse-proxy/commit/6ebf2d4) | step 5: k6 soak — 200 sockets held 10 min |
 
 To replay a specific step:
 
