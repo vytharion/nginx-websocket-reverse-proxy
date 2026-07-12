@@ -1,0 +1,17 @@
+# Secrets — NEVER COMMIT
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+service-account*.json
+# macOS clutter
+.DS_Store
+# Node
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+# k6 output
+k6-summary.json
