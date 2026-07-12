@@ -1,0 +1,14 @@
+services:
+  app:
+    build: ./app
+    environment:
+      PORT: 3000
+    expose:
+      - "3000"
+
+  nginx:
+    build: ./nginx
+    depends_on:
+      - app
+    ports:
+      - "8080:80"
